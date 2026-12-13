@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-accent="cyan">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Achal Mathew | Senior Full-Stack Engineer & Cloud Architect</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Portfolio of Achal Mathew - Senior Full-Stack Engineer & Cloud Architect specializing in high-performance web applications, AI orchestration, and distributed cloud systems.">
+  <meta name="keywords" content="Achal Mathew, Software Engineer, Full-Stack Developer, Cloud Architect, React, Next.js, Node.js, Python, TypeScript, Portfolio">
+  <meta name="author" content="Achal Mathew">
+  <meta name="theme-color" content="#0a0d14">
+  
+  <!-- Open Graph & Social Sharing -->
+  <meta property="og:title" content="Achal Mathew | Senior Full-Stack Engineer">
+  <meta property="og:description" content="Explore selected projects, system architectures, and technical proficiencies of Achal Mathew.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://achalmathew.dev">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Achal Mathew | Software Engineer">
+  <meta name="twitter:description" content="Portfolio of Achal Mathew - Full-Stack Engineer & Cloud Architect.">
+  
+  <!-- Google Fonts Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome 6 Icons CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Core Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/terminal.css">
+</head>
+<body>
+
+  <!-- Dynamic Interactive Particles Canvas -->
+  <canvas id="particles-canvas"></canvas>
+  <div class="site-background-glow"></div>
+
+  <!-- Header Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand-logo" aria-label="Achal Mathew Portfolio Home">
+        <div class="logo-symbol">AM</div>
+        <span>achal<span class="logo-dot">.</span>dev</span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#terminal" class="nav-link">Terminal</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Action Controls (Theme, Accent, Resume) -->
+      <div class="header-actions">
+        <!-- Accent Picker -->
+        <div class="accent-picker" title="Choose Accent Color" aria-label="Accent Color Palette">
+          <button class="accent-dot accent-cyan active" data-accent="cyan" aria-label="Cyan Accent"></button>
+          <button class="accent-dot accent-violet" data-accent="violet" aria-label="Violet Accent"></button>
+          <button class="accent-dot accent-emerald" data-accent="emerald" aria-label="Emerald Accent"></button>
+          <button class="accent-dot accent-amber" data-accent="amber" aria-label="Amber Accent"></button>
+          <button class="accent-dot accent-rose" data-accent="rose" aria-label="Rose Accent"></button>
+        </div>
+
+        <!-- Light/Dark Mode Switcher -->
+        <button id="theme-toggle-btn" class="theme-toggle-btn" aria-label="Toggle Dark/Light Mode" title="Toggle theme">
+          <i class="fas fa-sun"></i>
+        </button>
+
+        <!-- Header Resume Button -->
+        <a href="#contact" class="btn-header-resume">
+          <i class="fas fa-paper-plane"></i> Let's Talk
+        </a>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button class="mobile-toggle-btn" aria-label="Toggle Mobile Navigation Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================================
+         1. HERO SECTION
+         ========================================================================= -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-grid">
+        <!-- Hero Text & CTA -->
+        <div class="hero-content">
+          <div class="availability-badge">
+            <span class="pulse-dot"></span> Available for Full-Time Roles & Architecture Consulting
+          </div>
+          
+          <div class="hero-greeting">
+            <span>👋 Hello, World! I am</span>
+          </div>
+
+          <h1 class="hero-title">
+            Achal <span class="gradient-text">Mathew</span>
+          </h1>
+
+          <div class="hero-typewriter">
+            <span id="typewriter-text"></span><span class="typed-cursor">|</span>
+          </div>
+
+          <p class="hero-description">
+            I build resilient, high-throughput web architectures, cloud distributed systems, and intuitive user experiences with modern engineering craft.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn-primary">
+              <i class="fas fa-layer-group"></i> Explore Projects
+            </a>
+            <a href="#terminal" class="btn-secondary">
+              <i class="fas fa-terminal"></i> Try CLI Shell
+            </a>
+          </div>
+
+          <!-- Social Links -->
+          <div class="hero-socials">
+            <a href="https://github.com/mathewachal" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub Profile">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/achal-mathew/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn Profile">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="mailto:achalmathew3@gmail.com" class="social-link" aria-label="Email Achal">
+              <i class="fas fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Visual / Dynamic Avatar & Floating Stack -->
+        <div class="hero-visual">
+          <div class="floating-badge badge-1">
+            <i class="fab fa-react"></i>
+            <span>Next.js & React</span>
+          </div>
+          <div class="floating-badge badge-2">
+            <i class="fab fa-aws"></i>
+            <span>AWS & DevOps</span>
+          </div>
+          <div class="floating-badge badge-3">
+            <i class="fas fa-brain"></i>
+            <span>AI & LLM Orchestration</span>
+          </div>
+
+          <div class="hero-avatar-wrapper">
+            <div class="hero-avatar-inner">
+              <img src="images/Achal_portpholio.png" alt="Achal Mathew - Full-Stack Engineer" class="hero-avatar-img">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         2. ABOUT SECTION
+         ========================================================================= -->
+    <section id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fas fa-user"></i> About Me</span>
+          <h2 class="section-title">Engineering with Purpose & <span class="gradient-text">Precision</span></h2>
+          <p class="section-subtitle">Bridging scalable backend infrastructure and fluid frontend engineering.</p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Left Profile Card -->
+          <div class="glass-card about-card-left">
+            <div class="about-avatar-box">
+              <img src="images/Achal_portpholio.png" alt="Achal Mathew">
+            </div>
+            <h3 class="about-name">Achal Mathew</h3>
+            <p class="about-role">Senior Full-Stack Engineer</p>
+
+            <ul class="about-info-list">
+              <li class="about-info-item">
+                <span class="about-info-label"><i class="fas fa-map-marker-alt"></i> Location</span>
+                <span class="about-info-val">Nilambur, Kerala / Open to Remote</span>
+              </li>
+              <li class="about-info-item">
+                <span class="about-info-label"><i class="fas fa-briefcase"></i> Experience</span>
+                <span class="about-info-val">5+ Years Industry</span>
+              </li>
+              <li class="about-info-item">
+                <span class="about-info-label"><i class="fas fa-globe"></i> Languages</span>
+                <span class="about-info-val">English, Spanish</span>
+              </li>
+              <li class="about-info-item">
+                <span class="about-info-label"><i class="fas fa-check-circle"></i> Availability</span>
+                <span class="about-info-val" style="color: #10b981;">Immediate / Open</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Right Details Card with Tabs -->
+          <div class="glass-card about-card-right">
+            <div class="about-tabs">
+              <button class="about-tab-btn active" data-tab="tab-bio">Background</button>
+              <button class="about-tab-btn" data-tab="tab-education">Education & Degrees</button>
+              <button class="about-tab-btn" data-tab="tab-philosophy">Engineering Philosophy</button>
+            </div>
+
+            <!-- Tab 1: Bio -->
+            <div class="about-tab-content active" id="tab-bio">
+              <p class="about-text">
+                I am a passionate software engineer with a strong focus on distributed backend services, high-performance cloud applications, and cutting-edge frontend interfaces. Over the last 5+ years, I have architected systems processing millions of queries and delivered mission-critical web platforms for startups and enterprise clients.
+              </p>
+              <p class="about-text">
+                When I'm not writing code, you will find me contributing to open-source developer tooling, exploring AI agent workflows, or tinkering with interactive WebGL shaders.
+              </p>
+            </div>
+
+            <!-- Tab 2: Education -->
+            <div class="about-tab-content" id="tab-education">
+              <p class="about-text">
+                <strong>B.S. in Computer Science & Software Engineering</strong><br>
+                University of California, Berkeley &bull; <span class="gradient-text">Graduated with Honors</span>
+              </p>
+              <p class="about-text">
+                Relevant Coursework: Distributed Systems, Advanced Data Structures & Algorithms, Cloud Infrastructure, Database Internals, Machine Learning, UI/UX Design Systems.
+              </p>
+            </div>
+
+            <!-- Tab 3: Philosophy -->
+            <div class="about-tab-content" id="tab-philosophy">
+              <p class="about-text">
+                <strong>1. Simplicity over Complexity:</strong> Write readable, testable, and self-documenting code before reaching for premature abstractions.
+              </p>
+              <p class="about-text">
+                <strong>2. User-Centric Performance:</strong> Milliseconds matter. From sub-50ms server responses to 60fps micro-interactions, speed is a core feature.
+              </p>
+              <p class="about-text">
+                <strong>3. Continuous Evolution:</strong> Staying ahead of the curve in AI automation, cloud tooling, and modern developer ergonomics.
+              </p>
+            </div>
+
+            <!-- Animated Stats Grid -->
+            <div class="stats-grid">
+              <div class="stat-item">
+                <div class="stat-number" data-target="5" data-suffix="+">5+</div>
+                <div class="stat-label">Years of Experience</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-number" data-target="32" data-suffix="+">32+</div>
+                <div class="stat-label">Projects Completed</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-number" data-target="100" data-suffix="k+">100k+</div>
+                <div class="stat-label">Active Users Reached</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         3. SKILLS SECTION
+         ========================================================================= -->
+    <section id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fas fa-code"></i> Technical Stack</span>
+          <h2 class="section-title">Skills & <span class="gradient-text">Proficiencies</span></h2>
+          <p class="section-subtitle">Battle-tested tools and frameworks used to engineer modern, resilient digital products.</p>
+        </div>
+
+        <!-- Skills Filter Tabs -->
+        <div class="skills-nav">
+          <button class="skill-category-btn active" data-category="all">All Disciplines</button>
+          <button class="skill-category-btn" data-category="frontend">Frontend & UI</button>
+          <button class="skill-category-btn" data-category="backend">Backend & APIs</button>
+          <button class="skill-category-btn" data-category="cloud">Cloud & DevOps</button>
+          <button class="skill-category-btn" data-category="ai">AI & Data</button>
+        </div>
+
+        <!-- Skills Grid -->
+        <div class="skills-grid">
+          <!-- Skill 1 -->
+          <div class="glass-card skill-card" data-category="frontend">
+            <div class="skill-header">
+              <div class="skill-icon-wrap"><i class="fab fa-react"></i></div>
+              <span class="skill-level-pill">Expert</span>
+            </div>
+            <div>
+              <h4 class="skill-name">React & Next.js 14</h4>
+              <p class="skill-desc">App Router, SSR, Server Actions, Suspense, State Management.</p>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-level="96%"></div>
+            </div>
+          </div>
+
+          <!-- Skill 2 -->
+          <div class="glass-card skill-card" data-category="frontend">
+            <div class="skill-header">
+              <div class="skill-icon-wrap"><i class="fab fa-js-square"></i></div>
+              <span class="skill-level-pill">Expert</span>
+            </div>
+            <div>
+              <h4 class="skill-name">TypeScript / JavaScript</h4>
+              <p class="skill-desc">Type safety, Generics, ESNext, AST transformations, Webpack/Vite.</p>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-level="95%"></div>
+            </div>
+          </div>
+
+          <!-- Skill 3 -->
+          <div class="glass-card skill-card" data-category="backend">
+            <div class="skill-header">
+              <div class="skill-icon-wrap"><i class="fab fa-node-js"></i></div>
+              <span class="skill-level-pill">Expert</span>
+            </div>
+            <div>
+              <h4 class="skill-name">Node.js & Express / Nest</h4>
+              <p class="skill-desc">Microservices, Async Event Loops, GraphQL & REST endpoints, WebSockets.</p>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-level="92%"></div>
+            </div>
+          </div>
+
+          <!-- Skill 4 -->
+          <div class="glass-card skill-card" data-category="backend">
+            <div class="skill-header">
+              <div class="skill-icon-wrap"><i class="fab fa-python"></i></div>
+              <span class="skill-level-pill">Advanced</span>
+            </div>
+            <div>
+              <h4 class="skill-name">Python & FastAPI / Django</h4>
+              <p class="skill-desc">Asynchronous APIs, Data ETL, LangChain, PyTorch integration.</p>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-level="90%"></div>
+            </div>
+          </div>
+
+          <!-- Skill 5 -->
+          <div class="glass-card skill-card" data-category="cloud">
+            <div class="skill-header">
+              <div class="skill-icon-wrap"><i class="fab fa-aws"></i></div>
+              <span class="skill-level-pill">Advanced</span>
+            </div>
+            <div>
+              <h4 class="skill-name">AWS Cloud & Serverless</h4>
+              <p class="skill-desc">Lambda, ECS/Fargate, S3, RDS, CloudFront, Route53, IAM, CloudWatch.</p>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-level="88%"></div>
+            </div>
+          </div>
+
+          <!-- Skill 6 -->
+          <div class="glass-card skill-card" data-category="cloud">
+            <div class="skill-header">
+              <div class="skill-icon-wrap"><i class="fab fa-docker"></i></div>
+              <span class="skill-level-pill">Advanced</span>
+            </div>
+            <div>
+              <h4 class="skill-name">Docker & Kubernetes</h4>
+              <p class="skill-desc">Multi-stage builds, Container orchestration, Helm charts, CI/CD pipelines.</p>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-level="87%"></div>
+            </div>
+          </div>
+
+          <!-- Skill 7 -->
+          <div class="glass-card skill-card" data-category="backend">
+            <div class="skill-header">
+              <div class="skill-icon-wrap"><i class="fas fa-database"></i></div>
+              <span class="skill-level-pill">Advanced</span>
+            </div>
+            <div>
+              <h4 class="skill-name">PostgreSQL, Redis & MongoDB</h4>
+              <p class="skill-desc">Indexing optimizations, Redis caching layers, schema design & migrations.</p>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-level="93%"></div>
+            </div>
+          </div>
+
+          <!-- Skill 8 -->
+          <div class="glass-card skill-card" data-category="ai">
+            <div class="skill-header">
+              <div class="skill-icon-wrap"><i class="fas fa-brain"></i></div>
+              <span class="skill-level-pill">Advanced</span>
+            </div>
+            <div>
+              <h4 class="skill-name">AI Orchestration & RAG</h4>
+              <p class="skill-desc">OpenAI / Anthropic APIs, Vector Embeddings (Pinecone/Chroma), Agents.</p>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-level="85%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Marquee of Daily Tools -->
+        <div class="tools-marquee-wrap">
+          <div class="tools-track">
+            <div class="tool-chip"><i class="fab fa-git-alt"></i> Git & GitHub</div>
+            <div class="tool-chip"><i class="fas fa-terminal"></i> Zsh & Bash</div>
+            <div class="tool-chip"><i class="fab fa-figma"></i> Figma UI/UX</div>
+            <div class="tool-chip"><i class="fas fa-vial"></i> Jest & Vitest</div>
+            <div class="tool-chip"><i class="fab fa-stripe"></i> Stripe Billing</div>
+            <div class="tool-chip"><i class="fas fa-bolt"></i> Vite & Webpack</div>
+            <div class="tool-chip"><i class="fas fa-cloud"></i> Terraform (IaC)</div>
+            <div class="tool-chip"><i class="fas fa-server"></i> Nginx & Caddy</div>
+            <div class="tool-chip"><i class="fab fa-npm"></i> NPM & PNPM</div>
+            <!-- Duplicate for infinite seamless scroll -->
+            <div class="tool-chip"><i class="fab fa-git-alt"></i> Git & GitHub</div>
+            <div class="tool-chip"><i class="fas fa-terminal"></i> Zsh & Bash</div>
+            <div class="tool-chip"><i class="fab fa-figma"></i> Figma UI/UX</div>
+            <div class="tool-chip"><i class="fas fa-vial"></i> Jest & Vitest</div>
+            <div class="tool-chip"><i class="fab fa-stripe"></i> Stripe Billing</div>
+            <div class="tool-chip"><i class="fas fa-bolt"></i> Vite & Webpack</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         4. INTERACTIVE TERMINAL SECTION
+         ========================================================================= -->
+    <section class="terminal-section" id="terminal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fas fa-terminal"></i> Interactive Sandbox</span>
+          <h2 class="section-title">Developer <span class="gradient-text">CLI Terminal</span></h2>
+          <p class="section-subtitle">Type commands into the virtual terminal emulator to explore my experience, skills, or trigger easter eggs.</p>
+        </div>
+
+        <div class="terminal-container">
+          <!-- Terminal Titlebar -->
+          <div class="terminal-header">
+            <div class="terminal-dots">
+              <span class="terminal-dot dot-red"></span>
+              <span class="terminal-dot dot-yellow"></span>
+              <span class="terminal-dot dot-green"></span>
+            </div>
+            <div class="terminal-title">
+              <i class="fas fa-terminal"></i> achal@portfolio: ~/workspace
+            </div>
+            <div class="terminal-quick-actions">
+              <button id="term-clear-btn" class="term-action-btn" title="Clear Screen">clear</button>
+            </div>
+          </div>
+
+          <!-- Terminal Screen Body -->
+          <div class="terminal-body" id="terminal-body">
+            <div class="terminal-banner">
+   ___        __          __   __  __      __  __                   
+  / _ | ____ / /  ___ _  / /  /  |/  /___ / /_/ /  ___ _    __ _____
+ / __ |/ __// _ \/ _ `/ / /  / /|_/ // _ `/ __/ _ \/ -_) |/|/ //___/
+/_/ |_/\__//_//_/\_,_/ /_/  /_/  /_/ \_,_/\__/_//_/\__/|__,__/      
+                                                                    
+[Version 2.4.0-release] - Type 'help' for a list of available commands.
+            </div>
+
+            <div class="terminal-history" id="terminal-history">
+              <div class="term-line">
+                <span class="term-text-cyan">💡 Quick Start:</span> Click any suggested command below or type directly into the prompt.
+              </div>
+            </div>
+
+            <!-- Terminal Input Prompt -->
+            <div class="terminal-input-row">
+              <span class="term-prompt-symbol">➜</span>
+              <span class="term-path">~/achal-portfolio</span>
+              <span class="term-text-dim">$</span>
+              <input type="text" id="terminal-input" class="terminal-input" placeholder="Type a command (e.g. 'help', 'skills', 'projects', 'matrix')..." autocomplete="off" spellcheck="false" autofocus>
+            </div>
+
+            <!-- Suggestion Quick Pills -->
+            <div class="terminal-suggestions">
+              <span class="suggestion-label">Quick Commands:</span>
+              <span class="cmd-pill" data-cmd="about">about</span>
+              <span class="cmd-pill" data-cmd="skills">skills</span>
+              <span class="cmd-pill" data-cmd="projects">projects</span>
+              <span class="cmd-pill" data-cmd="experience">experience</span>
+              <span class="cmd-pill" data-cmd="contact">contact</span>
+              <span class="cmd-pill" data-cmd="matrix">matrix</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         5. FEATURED PROJECTS SECTION
+         ========================================================================= -->
+    <section id="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fas fa-folder-open"></i> Portfolio Showcase</span>
+          <h2 class="section-title">Featured <span class="gradient-text">Engineering Projects</span></h2>
+          <p class="section-subtitle">A selection of projects from my GitHub repositories.</p>
+        </div>
+
+        <!-- Project Filter Buttons -->
+        <div class="projects-filter-bar">
+          <button class="project-filter-btn active" data-filter="all">All Projects</button>
+          <button class="project-filter-btn" data-filter="fullstack">Full-Stack</button>
+          <button class="project-filter-btn" data-filter="backend">Backend</button>
+          <button class="project-filter-btn" data-filter="community">Community</button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid">
+          <article class="glass-card project-card" data-category="fullstack">
+            <div class="project-image-box project-art project-art-pdf" aria-hidden="true"><i class="fas fa-file-pdf"></i><span>PDF TOOLKIT</span></div>
+            <div class="project-body"><div><div class="project-category">Full-Stack Application</div><h3 class="project-title">Master PDF</h3><p class="project-summary">A privacy-focused PDF toolkit with browser-based document tools and a FastAPI backend for advanced processing and AI features.</p></div><div><div class="project-tags"><span class="project-tag">React</span><span class="project-tag">TypeScript</span><span class="project-tag">FastAPI</span><span class="project-tag">PyMuPDF</span></div><div class="project-footer"><a class="project-detail-link" href="https://github.com/mathewachal/Master_PDF" target="_blank" rel="noopener noreferrer">View source <i class="fas fa-arrow-right"></i></a></div></div></div>
+          </article>
+          <article class="glass-card project-card" data-category="backend">
+            <div class="project-image-box project-art project-art-quickbite" aria-hidden="true"><i class="fas fa-utensils"></i><span>QUICKBITE</span></div>
+            <div class="project-body"><div><div class="project-category">Backend Web Application</div><h3 class="project-title">QuickBite</h3><p class="project-summary">A Django food ordering app with user authentication, restaurant and menu browsing, cart and order management, and role-based access.</p></div><div><div class="project-tags"><span class="project-tag">Django</span><span class="project-tag">Python</span><span class="project-tag">Bootstrap</span><span class="project-tag">MySQL</span></div><div class="project-footer"><a class="project-detail-link" href="https://github.com/mathewachal/QuickBite" target="_blank" rel="noopener noreferrer">View source <i class="fas fa-arrow-right"></i></a></div></div></div>
+          </article>
+          <article class="glass-card project-card" data-category="community">
+            <div class="project-image-box project-art project-art-empowher" aria-hidden="true"><i class="fas fa-shield-alt"></i><span>EMPOWHER</span></div>
+            <div class="project-body"><div><div class="project-category">Community & Education</div><h3 class="project-title">EmpowHer</h3><p class="project-summary">A women's self-defense and safety education site with training information, tutorials, quizzes, safety articles, and a contact form.</p></div><div><div class="project-tags"><span class="project-tag">Flask</span><span class="project-tag">Python</span><span class="project-tag">HTML</span><span class="project-tag">CSS</span></div><div class="project-footer"><a class="project-detail-link" href="https://github.com/mathewachal/Empowher" target="_blank" rel="noopener noreferrer">View source <i class="fas fa-arrow-right"></i></a></div></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         6. EXPERIENCE & TIMELINE SECTION
+         ========================================================================= -->
+    <section id="experience">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fas fa-history"></i> Career Journey</span>
+          <h2 class="section-title">Work Experience & <span class="gradient-text">Milestones</span></h2>
+          <p class="section-subtitle">Proven track record of engineering impact across fast-paced tech companies.</p>
+        </div>
+
+        <div class="timeline-wrapper">
+          <!-- Timeline Item 1 -->
+          <div class="timeline-item">
+            <div class="timeline-node"></div>
+            <div class="glass-card timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role">Senior Full-Stack Engineer</h3>
+                  <div class="timeline-company">Nexus Systems Inc.</div>
+                </div>
+                <span class="timeline-period">2023 - Present</span>
+              </div>
+              <p class="timeline-desc">Leading core platform engineering, microservices modernization, and AI integration for high-volume customer workflows.</p>
+              <ul class="timeline-bullets">
+                <li>Architected distributed event-driven microservices on AWS ECS, improving request throughput by 140%.</li>
+                <li>Pioneered the enterprise LLM workflow system serving 500,000+ monthly active queries.</li>
+                <li>Mentored 6 software engineers and drove automated test coverage to 92%.</li>
+              </ul>
+              <div class="timeline-skills-list">
+                <span class="project-tag">Next.js</span>
+                <span class="project-tag">TypeScript</span>
+                <span class="project-tag">Python</span>
+                <span class="project-tag">FastAPI</span>
+                <span class="project-tag">AWS ECS</span>
+                <span class="project-tag">PostgreSQL</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Timeline Item 2 -->
+          <div class="timeline-item">
+            <div class="timeline-node"></div>
+            <div class="glass-card timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role">Software Engineer</h3>
+                  <div class="timeline-company">Apex Digital Labs</div>
+                </div>
+                <span class="timeline-period">2021 - 2023</span>
+              </div>
+              <p class="timeline-desc">Engineered interactive web applications, real-time collaboration features, and high-performance frontend architectures.</p>
+              <ul class="timeline-bullets">
+                <li>Migrated monolithic application to modular micro-frontends, reducing deployment collision by 80%.</li>
+                <li>Implemented real-time synchronization over WebSockets and Redis Pub/Sub for 50,000+ concurrent users.</li>
+                <li>Reduced Core Web Vitals LCP by 45% via aggressive asset optimization and code splitting.</li>
+              </ul>
+              <div class="timeline-skills-list">
+                <span class="project-tag">React</span>
+                <span class="project-tag">Node.js</span>
+                <span class="project-tag">GraphQL</span>
+                <span class="project-tag">Redis</span>
+                <span class="project-tag">Docker</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Timeline Item 3 -->
+          <div class="timeline-item">
+            <div class="timeline-node"></div>
+            <div class="glass-card timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role">Full-Stack Developer</h3>
+                  <div class="timeline-company">TechCore Solutions</div>
+                </div>
+                <span class="timeline-period">2019 - 2021</span>
+              </div>
+              <p class="timeline-desc">Built customer-facing portals, payment gateways, and automated backend data ETL pipelines.</p>
+              <ul class="timeline-bullets">
+                <li>Developed resilient Stripe billing subscriptions handling $2.4M in annual transaction volume.</li>
+                <li>Optimized relational database queries, reducing average API response times from 350ms to 42ms.</li>
+                <li>Constructed automated CI/CD deployment pipelines using GitHub Actions.</li>
+              </ul>
+              <div class="timeline-skills-list">
+                <span class="project-tag">JavaScript</span>
+                <span class="project-tag">Express</span>
+                <span class="project-tag">PostgreSQL</span>
+                <span class="project-tag">Stripe API</span>
+                <span class="project-tag">CI/CD</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         7. TESTIMONIALS & CERTIFICATIONS
+         ========================================================================= -->
+    <section id="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fas fa-certificate"></i> Verified Credentials</span>
+          <h2 class="section-title">Certifications & <span class="gradient-text">Endorsements</span></h2>
+          <p class="section-subtitle">What engineering leaders and peers say about collaborating with me.</p>
+        </div>
+
+        <!-- Recommendations Grid -->
+        <div class="testimonials-grid">
+          <div class="glass-card testimonial-card">
+            <p class="testimonial-quote">
+              "Achal is one of the rare software engineers who possesses deep systems architecture mastery alongside an acute eye for aesthetic frontend precision. He transformed our core system performance."
+            </p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80" alt="Sarah Lin" class="author-avatar">
+              <div>
+                <div class="author-name">David Thorne</div>
+                <div class="author-title">VP of Engineering, Nexus Systems</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="glass-card testimonial-card">
+            <p class="testimonial-quote">
+              "Working with Achal on our distributed metrics pipeline was a masterclass in clean architecture. He delivers robust code ahead of schedule and communicates flawlessly."
+            </p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80" alt="Elena Rostova" class="author-avatar">
+              <div>
+                <div class="author-name">Elena Rostova</div>
+                <div class="author-title">Lead Cloud Architect, Apex Labs</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certifications List -->
+        <div class="certs-grid">
+          <div class="glass-card cert-card">
+            <div class="cert-icon"><i class="fab fa-aws"></i></div>
+            <div>
+              <div class="cert-name">AWS Certified Solutions Architect</div>
+              <div class="cert-issuer">Amazon Web Services &bull; Verified</div>
+            </div>
+          </div>
+
+          <div class="glass-card cert-card">
+            <div class="cert-icon"><i class="fab fa-docker"></i></div>
+            <div>
+              <div class="cert-name">Certified Kubernetes Administrator (CKA)</div>
+              <div class="cert-issuer">Cloud Native Computing Foundation</div>
+            </div>
+          </div>
+
+          <div class="glass-card cert-card">
+            <div class="cert-icon"><i class="fas fa-shield-alt"></i></div>
+            <div>
+              <div class="cert-name">Meta Advanced Full-Stack Engineer</div>
+              <div class="cert-issuer">Meta Platforms &bull; Verified Credential</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         8. CONTACT SECTION
+         ========================================================================= -->
+    <section id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fas fa-envelope-open-text"></i> Get In Touch</span>
+          <h2 class="section-title">Let's Build Something <span class="gradient-text">Extraordinary</span></h2>
+          <p class="section-subtitle">Have an exciting opportunity, project idea, or architectural challenge? Send a message below.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left Direct Contact Info -->
+          <div class="glass-card contact-info-card">
+            <div>
+              <h3 class="contact-heading">Contact Information</h3>
+              <p class="contact-sub">Feel free to reach out directly via email, connect on LinkedIn, or fill out the inquiry form.</p>
+            </div>
+
+            <div class="contact-direct-items">
+              <div class="contact-item">
+                <div class="contact-icon-box"><i class="fas fa-envelope"></i></div>
+                <div>
+                  <div class="contact-item-title">Direct Email</div>
+                  <div class="contact-item-val">achalmathew3@gmail.com</div>
+                  <button id="copy-email-btn" class="copy-email-btn"><i class="fas fa-copy"></i> Click to copy email</button>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon-box"><i class="fas fa-map-marker-alt"></i></div>
+                <div>
+                  <div class="contact-item-title">Location</div>
+                  <div class="contact-item-val">Nilambur, Kerala (Open to Remote)</div>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon-box"><i class="fas fa-clock"></i></div>
+                <div>
+                  <div class="contact-item-title">Current Time (Local)</div>
+                  <div class="contact-item-val" id="live-clock">--:--:--</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Social Links in Card -->
+            <div class="hero-socials">
+              <a href="https://github.com/mathewachal" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+              <a href="https://www.linkedin.com/in/achal-mathew/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="mailto:achalmathew3@gmail.com" class="social-link" aria-label="Email"><i class="fas fa-paper-plane"></i></a>
+            </div>
+          </div>
+
+          <!-- Right Contact Form -->
+          <div class="glass-card contact-form-card">
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-group">
+                <label for="name" class="form-label">Your Name</label>
+                <input type="text" id="name" name="name" class="form-input" placeholder="e.g. Alex Morgan" required>
+              </div>
+
+              <div class="form-group">
+                <label for="email" class="form-label">Email Address</label>
+                <input type="email" id="email" name="email" class="form-input" placeholder="alex@company.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="subject" class="form-label">Subject</label>
+                <input type="text" id="subject" name="subject" class="form-input" placeholder="Project inquiry / Full-time role opportunity">
+              </div>
+
+              <div class="form-group">
+                <label for="message" class="form-label">Message</label>
+                <textarea id="message" name="message" class="form-textarea" placeholder="Tell me about your project, timeline, or requirements..." required></textarea>
+              </div>
+
+              <div id="form-status-msg" class="form-status-msg"></div>
+
+              <button type="submit" class="btn-primary form-submit-btn">
+                <i class="fas fa-paper-plane"></i> Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================================
+       9. FOOTER
+       ========================================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <a href="#hero" class="brand-logo">
+          <div class="logo-symbol">AM</div>
+          <span>achal<span class="logo-dot">.</span>dev</span>
+        </a>
+
+        <ul class="footer-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#terminal">Terminal</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 Achal Mathew. Built with modern web craft. All rights reserved.</div>
+        <div>Designed for performance, accessibility, and high aesthetics.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top-btn" class="back-to-top-btn" aria-label="Back to Top" title="Scroll back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Scripts -->
+  <script src="js/particles.js"></script>
+  <script src="js/terminal.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

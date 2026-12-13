@@ -1,0 +1,22 @@
+{
+  "name": "achalmathew-portfolio",
+  "version": "1.0.0",
+  "description": "Personal Portfolio Website for Achal Mathew - Senior Full-Stack Engineer & Cloud Architect",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve -l 3000 .",
+    "start": "npx serve -l 3000 .",
+    "serve": "npx serve ."
+  },
+  "keywords": [
+    "portfolio",
+    "software-engineer",
+    "developer",
+    "fullstack",
+    "html5",
+    "css3",
+    "javascript"
+  ],
+  "author": "Achal Mathew",
+  "license": "MIT"
+}
