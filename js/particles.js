@@ -35,9 +35,15 @@
     mouse.y = null;
   });
 
+  let lastWidth = window.innerWidth;
+
   window.addEventListener('resize', () => {
+    const widthChanged = window.innerWidth !== lastWidth;
+    lastWidth = window.innerWidth;
     resizeCanvas();
-    initParticles();
+    if (widthChanged) {
+      initParticles();
+    }
   });
 
   // Get dynamic RGB from CSS variable

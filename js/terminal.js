@@ -34,9 +34,8 @@
 `,
 
     about: () => `
-<div class="term-line"><span class="term-text-purple">Achal Mathew</span> - Full-Stack Engineer & System Architect</div>
-<div class="term-line">Specialized in building high-throughput web applications, cloud-native architectures, and intuitive modern interfaces.</div>
-<div class="term-line">Passionate about clean code, high availability, AI integration, and developer velocity.</div>
+<div class="term-line"><span class="term-text-purple">Achal Mathew</span> - Software Developer</div>
+<div class="term-line">Software Developer at Expectation Walkers GenAI Research and Services Pvt Ltd.</div>
 `,
 
     skills: () => `
@@ -55,12 +54,9 @@
 `,
 
     experience: () => `
-<div class="term-line"><span class="term-text-green">Senior Full-Stack Engineer</span> @ Nexus Systems (2023 - Present)</div>
-<div class="term-line">  - Spearheaded cloud architecture and microservices scaling to 500k+ MAU.</div>
-<div class="term-line"><span class="term-text-cyan">Software Engineer</span> @ Apex Digital Labs (2021 - 2023)</div>
-<div class="term-line">  - Built real-time collaborative applications and high-performance frontend micro-frontends.</div>
-<div class="term-line"><span class="term-text-yellow">Full-Stack Developer</span> @ TechCore Solutions (2019 - 2021)</div>
-<div class="term-line">  - Designed resilient RESTful APIs, relational databases, and automated testing pipelines.</div>
+<div class="term-line"><span class="term-text-green">Software Developer</span> @ Expectation Walkers GenAI Research and Services Pvt Ltd (Current)</div>
+<div class="term-line"><span class="term-text-cyan">Software Developer Intern</span> @ Expectation Walkers GenAI Research and Services Pvt Ltd (May 4 – November 4, 2026)</div>
+<div class="term-line">Completed a six-month internship at the same company before moving into the current role.</div>
 `,
 
     contact: () => `
@@ -77,8 +73,8 @@
 
     resume: () => `
 <div class="term-line"><span class="term-text-green">📄 Achal Mathew Resume Summary</span></div>
-<div class="term-line">5+ Years Software Engineering Experience | Full-Stack & Cloud Architecture</div>
-<div class="term-line">To download complete PDF resume, click the <span class="term-text-cyan">'Download CV'</span> button in the header or hero section.</div>
+<div class="term-line">Software Developer at Expectation Walkers GenAI Research and Services Pvt Ltd</div>
+<div class="term-line">Completed a six-month internship at the same company from May 4 to November 4, 2026.</div>
 `,
 
     whoami: () => `

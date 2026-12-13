@@ -4,16 +4,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="X-UA-Compatible" content="ie=edge">
-  <title>Achal Mathew | Senior Full-Stack Engineer & Cloud Architect</title>
+  <title>Achal Mathew | Software Developer</title>
   
   <!-- SEO Meta Tags -->
-  <meta name="description" content="Portfolio of Achal Mathew - Senior Full-Stack Engineer & Cloud Architect specializing in high-performance web applications, AI orchestration, and distributed cloud systems.">
+  <meta name="description" content="Portfolio of Achal Mathew, Software Developer at Expectation Walkers GenAI Research and Services Pvt Ltd.">
   <meta name="keywords" content="Achal Mathew, Software Engineer, Full-Stack Developer, Cloud Architect, React, Next.js, Node.js, Python, TypeScript, Portfolio">
   <meta name="author" content="Achal Mathew">
   <meta name="theme-color" content="#0a0d14">
   
   <!-- Open Graph & Social Sharing -->
-  <meta property="og:title" content="Achal Mathew | Senior Full-Stack Engineer">
+  <meta property="og:title" content="Achal Mathew | Software Developer">
   <meta property="og:description" content="Explore selected projects, system architectures, and technical proficiencies of Achal Mathew.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://achalmathew.dev">
@@ -22,7 +22,7 @@
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Achal Mathew | Software Engineer">
-  <meta name="twitter:description" content="Portfolio of Achal Mathew - Full-Stack Engineer & Cloud Architect.">
+  <meta name="twitter:description" content="Portfolio of Achal Mathew, Software Developer.">
   
   <!-- Google Fonts Preconnect -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -52,20 +52,35 @@
 
       <!-- Desktop Nav Links -->
       <nav aria-label="Main Navigation">
-        <ul class="nav-links">
+        <ul class="nav-links" id="primary-navigation">
           <li><a href="#about" class="nav-link">About</a></li>
           <li><a href="#skills" class="nav-link">Skills</a></li>
           <li><a href="#terminal" class="nav-link">Terminal</a></li>
           <li><a href="#projects" class="nav-link">Projects</a></li>
           <li><a href="#experience" class="nav-link">Experience</a></li>
           <li><a href="#contact" class="nav-link">Contact</a></li>
+          <li class="mobile-nav-extras">
+            <div class="mobile-accent-row">
+              <span class="mobile-extras-label">Accent Theme</span>
+              <div class="accent-picker mobile-accent-picker" aria-label="Mobile Accent Color Palette">
+                <button class="accent-dot accent-cyan active" data-accent="cyan" aria-label="Cyan Accent"></button>
+                <button class="accent-dot accent-violet" data-accent="violet" aria-label="Violet Accent"></button>
+                <button class="accent-dot accent-emerald" data-accent="emerald" aria-label="Emerald Accent"></button>
+                <button class="accent-dot accent-amber" data-accent="amber" aria-label="Amber Accent"></button>
+                <button class="accent-dot accent-rose" data-accent="rose" aria-label="Rose Accent"></button>
+              </div>
+            </div>
+            <a href="#contact" class="btn-primary mobile-nav-cta">
+              <i class="fas fa-paper-plane"></i> Let's Talk
+            </a>
+          </li>
         </ul>
       </nav>
 
       <!-- Action Controls (Theme, Accent, Resume) -->
       <div class="header-actions">
         <!-- Accent Picker -->
-        <div class="accent-picker" title="Choose Accent Color" aria-label="Accent Color Palette">
+        <div class="accent-picker header-accent-picker" title="Choose Accent Color" aria-label="Accent Color Palette">
           <button class="accent-dot accent-cyan active" data-accent="cyan" aria-label="Cyan Accent"></button>
           <button class="accent-dot accent-violet" data-accent="violet" aria-label="Violet Accent"></button>
           <button class="accent-dot accent-emerald" data-accent="emerald" aria-label="Emerald Accent"></button>
@@ -84,7 +99,7 @@
         </a>
 
         <!-- Mobile Menu Toggle Button -->
-        <button class="mobile-toggle-btn" aria-label="Toggle Mobile Navigation Menu">
+        <button class="mobile-toggle-btn" aria-label="Toggle Mobile Navigation Menu" aria-expanded="false" aria-controls="primary-navigation">
           <span></span>
           <span></span>
           <span></span>
@@ -92,6 +107,7 @@
       </div>
     </div>
   </header>
+  <div class="mobile-nav-backdrop" aria-hidden="true"></div>
 
   <main>
     <!-- =========================================================================
@@ -102,7 +118,7 @@
         <!-- Hero Text & CTA -->
         <div class="hero-content">
           <div class="availability-badge">
-            <span class="pulse-dot"></span> Available for Full-Time Roles & Architecture Consulting
+            <span class="pulse-dot"></span> Software Developer at Expectation Walkers GenAI Research and Services Pvt Ltd
           </div>
           
           <div class="hero-greeting">
@@ -118,7 +134,7 @@
           </div>
 
           <p class="hero-description">
-            I build resilient, high-throughput web architectures, cloud distributed systems, and intuitive user experiences with modern engineering craft.
+            I work as a Software Developer at Expectation Walkers GenAI Research and Services Pvt Ltd.
           </p>
 
           <div class="hero-cta-group">
@@ -146,17 +162,19 @@
 
         <!-- Hero Visual / Dynamic Avatar & Floating Stack -->
         <div class="hero-visual">
-          <div class="floating-badge badge-1">
-            <i class="fab fa-react"></i>
-            <span>Next.js & React</span>
-          </div>
-          <div class="floating-badge badge-2">
-            <i class="fab fa-aws"></i>
-            <span>AWS & DevOps</span>
-          </div>
-          <div class="floating-badge badge-3">
-            <i class="fas fa-brain"></i>
-            <span>AI & LLM Orchestration</span>
+          <div class="hero-badges">
+            <div class="floating-badge badge-1">
+              <i class="fab fa-react"></i>
+              <span>Next.js & React</span>
+            </div>
+            <div class="floating-badge badge-2">
+              <i class="fab fa-aws"></i>
+              <span>AWS & DevOps</span>
+            </div>
+            <div class="floating-badge badge-3">
+              <i class="fas fa-brain"></i>
+              <span>AI & LLM Orchestration</span>
+            </div>
           </div>
 
           <div class="hero-avatar-wrapper">
@@ -186,7 +204,7 @@
               <img src="images/Achal_portpholio.png" alt="Achal Mathew">
             </div>
             <h3 class="about-name">Achal Mathew</h3>
-            <p class="about-role">Senior Full-Stack Engineer</p>
+            <p class="about-role">Software Developer</p>
 
             <ul class="about-info-list">
               <li class="about-info-item">
@@ -195,7 +213,7 @@
               </li>
               <li class="about-info-item">
                 <span class="about-info-label"><i class="fas fa-briefcase"></i> Experience</span>
-                <span class="about-info-val">5+ Years Industry</span>
+                <span class="about-info-val">6-month internship completed</span>
               </li>
               <li class="about-info-item">
                 <span class="about-info-label"><i class="fas fa-globe"></i> Languages</span>
@@ -203,7 +221,7 @@
               </li>
               <li class="about-info-item">
                 <span class="about-info-label"><i class="fas fa-check-circle"></i> Availability</span>
-                <span class="about-info-val" style="color: #10b981;">Immediate / Open</span>
+                <span class="about-info-val" style="color: #10b981;">Currently employed</span>
               </li>
             </ul>
           </div>
@@ -219,10 +237,7 @@
             <!-- Tab 1: Bio -->
             <div class="about-tab-content active" id="tab-bio">
               <p class="about-text">
-                I am a passionate software engineer with a strong focus on distributed backend services, high-performance cloud applications, and cutting-edge frontend interfaces. Over the last 5+ years, I have architected systems processing millions of queries and delivered mission-critical web platforms for startups and enterprise clients.
-              </p>
-              <p class="about-text">
-                When I'm not writing code, you will find me contributing to open-source developer tooling, exploring AI agent workflows, or tinkering with interactive WebGL shaders.
+                I currently work as a Software Developer at Expectation Walkers GenAI Research and Services Pvt Ltd. I completed a six-month internship at the same company from May 4 to November 4, 2026.
               </p>
             </div>
 
@@ -250,21 +265,6 @@
               </p>
             </div>
 
-            <!-- Animated Stats Grid -->
-            <div class="stats-grid">
-              <div class="stat-item">
-                <div class="stat-number" data-target="5" data-suffix="+">5+</div>
-                <div class="stat-label">Years of Experience</div>
-              </div>
-              <div class="stat-item">
-                <div class="stat-number" data-target="32" data-suffix="+">32+</div>
-                <div class="stat-label">Projects Completed</div>
-              </div>
-              <div class="stat-item">
-                <div class="stat-number" data-target="100" data-suffix="k+">100k+</div>
-                <div class="stat-label">Active Users Reached</div>
-              </div>
-            </div>
           </div>
         </div>
       </div>
@@ -486,7 +486,7 @@
               <span class="term-prompt-symbol">➜</span>
               <span class="term-path">~/achal-portfolio</span>
               <span class="term-text-dim">$</span>
-              <input type="text" id="terminal-input" class="terminal-input" placeholder="Type a command (e.g. 'help', 'skills', 'projects', 'matrix')..." autocomplete="off" spellcheck="false" autofocus>
+              <input type="text" id="terminal-input" class="terminal-input" placeholder="Type a command (e.g. 'help', 'skills')..." autocomplete="off" spellcheck="false" aria-label="Terminal command input">
             </div>
 
             <!-- Suggestion Quick Pills -->
@@ -553,154 +553,31 @@
         </div>
 
         <div class="timeline-wrapper">
-          <!-- Timeline Item 1 -->
           <div class="timeline-item">
             <div class="timeline-node"></div>
             <div class="glass-card timeline-card">
               <div class="timeline-header">
                 <div>
-                  <h3 class="timeline-role">Senior Full-Stack Engineer</h3>
-                  <div class="timeline-company">Nexus Systems Inc.</div>
+                  <h3 class="timeline-role">Software Developer</h3>
+                  <div class="timeline-company">Expectation Walkers GenAI Research and Services Pvt Ltd</div>
                 </div>
-                <span class="timeline-period">2023 - Present</span>
+                <span class="timeline-period">Present</span>
               </div>
-              <p class="timeline-desc">Leading core platform engineering, microservices modernization, and AI integration for high-volume customer workflows.</p>
-              <ul class="timeline-bullets">
-                <li>Architected distributed event-driven microservices on AWS ECS, improving request throughput by 140%.</li>
-                <li>Pioneered the enterprise LLM workflow system serving 500,000+ monthly active queries.</li>
-                <li>Mentored 6 software engineers and drove automated test coverage to 92%.</li>
-              </ul>
-              <div class="timeline-skills-list">
-                <span class="project-tag">Next.js</span>
-                <span class="project-tag">TypeScript</span>
-                <span class="project-tag">Python</span>
-                <span class="project-tag">FastAPI</span>
-                <span class="project-tag">AWS ECS</span>
-                <span class="project-tag">PostgreSQL</span>
-              </div>
+              <p class="timeline-desc">Currently working as a Software Developer at Expectation Walkers GenAI Research and Services Pvt Ltd.</p>
             </div>
           </div>
 
-          <!-- Timeline Item 2 -->
           <div class="timeline-item">
             <div class="timeline-node"></div>
             <div class="glass-card timeline-card">
               <div class="timeline-header">
                 <div>
-                  <h3 class="timeline-role">Software Engineer</h3>
-                  <div class="timeline-company">Apex Digital Labs</div>
+                  <h3 class="timeline-role">Software Developer Intern</h3>
+                  <div class="timeline-company">Expectation Walkers GenAI Research and Services Pvt Ltd</div>
                 </div>
-                <span class="timeline-period">2021 - 2023</span>
+                <span class="timeline-period">May 4, 2026 – November 4, 2026</span>
               </div>
-              <p class="timeline-desc">Engineered interactive web applications, real-time collaboration features, and high-performance frontend architectures.</p>
-              <ul class="timeline-bullets">
-                <li>Migrated monolithic application to modular micro-frontends, reducing deployment collision by 80%.</li>
-                <li>Implemented real-time synchronization over WebSockets and Redis Pub/Sub for 50,000+ concurrent users.</li>
-                <li>Reduced Core Web Vitals LCP by 45% via aggressive asset optimization and code splitting.</li>
-              </ul>
-              <div class="timeline-skills-list">
-                <span class="project-tag">React</span>
-                <span class="project-tag">Node.js</span>
-                <span class="project-tag">GraphQL</span>
-                <span class="project-tag">Redis</span>
-                <span class="project-tag">Docker</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Timeline Item 3 -->
-          <div class="timeline-item">
-            <div class="timeline-node"></div>
-            <div class="glass-card timeline-card">
-              <div class="timeline-header">
-                <div>
-                  <h3 class="timeline-role">Full-Stack Developer</h3>
-                  <div class="timeline-company">TechCore Solutions</div>
-                </div>
-                <span class="timeline-period">2019 - 2021</span>
-              </div>
-              <p class="timeline-desc">Built customer-facing portals, payment gateways, and automated backend data ETL pipelines.</p>
-              <ul class="timeline-bullets">
-                <li>Developed resilient Stripe billing subscriptions handling $2.4M in annual transaction volume.</li>
-                <li>Optimized relational database queries, reducing average API response times from 350ms to 42ms.</li>
-                <li>Constructed automated CI/CD deployment pipelines using GitHub Actions.</li>
-              </ul>
-              <div class="timeline-skills-list">
-                <span class="project-tag">JavaScript</span>
-                <span class="project-tag">Express</span>
-                <span class="project-tag">PostgreSQL</span>
-                <span class="project-tag">Stripe API</span>
-                <span class="project-tag">CI/CD</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- =========================================================================
-         7. TESTIMONIALS & CERTIFICATIONS
-         ========================================================================= -->
-    <section id="testimonials">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag"><i class="fas fa-certificate"></i> Verified Credentials</span>
-          <h2 class="section-title">Certifications & <span class="gradient-text">Endorsements</span></h2>
-          <p class="section-subtitle">What engineering leaders and peers say about collaborating with me.</p>
-        </div>
-
-        <!-- Recommendations Grid -->
-        <div class="testimonials-grid">
-          <div class="glass-card testimonial-card">
-            <p class="testimonial-quote">
-              "Achal is one of the rare software engineers who possesses deep systems architecture mastery alongside an acute eye for aesthetic frontend precision. He transformed our core system performance."
-            </p>
-            <div class="testimonial-author">
-              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80" alt="Sarah Lin" class="author-avatar">
-              <div>
-                <div class="author-name">David Thorne</div>
-                <div class="author-title">VP of Engineering, Nexus Systems</div>
-              </div>
-            </div>
-          </div>
-
-          <div class="glass-card testimonial-card">
-            <p class="testimonial-quote">
-              "Working with Achal on our distributed metrics pipeline was a masterclass in clean architecture. He delivers robust code ahead of schedule and communicates flawlessly."
-            </p>
-            <div class="testimonial-author">
-              <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80" alt="Elena Rostova" class="author-avatar">
-              <div>
-                <div class="author-name">Elena Rostova</div>
-                <div class="author-title">Lead Cloud Architect, Apex Labs</div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Certifications List -->
-        <div class="certs-grid">
-          <div class="glass-card cert-card">
-            <div class="cert-icon"><i class="fab fa-aws"></i></div>
-            <div>
-              <div class="cert-name">AWS Certified Solutions Architect</div>
-              <div class="cert-issuer">Amazon Web Services &bull; Verified</div>
-            </div>
-          </div>
-
-          <div class="glass-card cert-card">
-            <div class="cert-icon"><i class="fab fa-docker"></i></div>
-            <div>
-              <div class="cert-name">Certified Kubernetes Administrator (CKA)</div>
-              <div class="cert-issuer">Cloud Native Computing Foundation</div>
-            </div>
-          </div>
-
-          <div class="glass-card cert-card">
-            <div class="cert-icon"><i class="fas fa-shield-alt"></i></div>
-            <div>
-              <div class="cert-name">Meta Advanced Full-Stack Engineer</div>
-              <div class="cert-issuer">Meta Platforms &bull; Verified Credential</div>
+              <p class="timeline-desc">Completed a six-month internship at the same company before moving into the Software Developer role.</p>
             </div>
           </div>
         </div>

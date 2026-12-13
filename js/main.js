@@ -101,8 +101,19 @@ function initNavigation() {
   const header = document.querySelector('.site-header');
   const mobileToggle = document.querySelector('.mobile-toggle-btn');
   const navLinks = document.querySelector('.nav-links');
+  const navBackdrop = document.querySelector('.mobile-nav-backdrop');
+  const mobileCta = document.querySelector('.mobile-nav-cta');
   const navItems = document.querySelectorAll('.nav-link');
   const sections = document.querySelectorAll('section[id]');
+
+  function setMobileMenuState(isOpen) {
+    mobileToggle?.classList.toggle('active', isOpen);
+    mobileToggle?.setAttribute('aria-expanded', String(isOpen));
+    navLinks?.classList.toggle('open', isOpen);
+    navBackdrop?.classList.toggle('active', isOpen);
+    header?.classList.toggle('menu-open', isOpen);
+    document.body.classList.toggle('nav-open', isOpen);
+  }
 
   // Header scroll shadow
   window.addEventListener('scroll', () => {
@@ -135,16 +146,28 @@ function initNavigation() {
   // Mobile menu toggle
   if (mobileToggle && navLinks) {
     mobileToggle.addEventListener('click', () => {
-      mobileToggle.classList.toggle('active');
-      navLinks.classList.toggle('open');
+      const willOpen = !navLinks.classList.contains('open');
+      setMobileMenuState(willOpen);
     });
 
-    // Close mobile menu when clicking nav link
+    // Close mobile menu when clicking nav link or drawer CTA
     navItems.forEach(link => {
-      link.addEventListener('click', () => {
-        mobileToggle.classList.remove('active');
-        navLinks.classList.remove('open');
-      });
+      link.addEventListener('click', () => setMobileMenuState(false));
+    });
+
+    mobileCta?.addEventListener('click', () => setMobileMenuState(false));
+    navBackdrop?.addEventListener('click', () => setMobileMenuState(false));
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && navLinks.classList.contains('open')) {
+        setMobileMenuState(false);
+      }
+    });
+
+    window.addEventListener('resize', () => {
+      if (window.innerWidth > 768 && navLinks.classList.contains('open')) {
+        setMobileMenuState(false);
+      }
     });
   }
 }
@@ -157,11 +180,9 @@ function initTypewriter() {
   if (!typewriterElem) return;
 
   const phrases = [
-    'Full-Stack Software Engineer',
-    'Cloud & Distributed Systems Architect',
-    'AI & Intelligent Agents Developer',
-    'Modern UI/UX & Web Performance Specialist',
-    'Passionate Open-Source Contributor'
+    'Software Developer',
+    'Web Application Developer',
+    'Building with React and Python'
   ];
 
   let phraseIndex = 0;
