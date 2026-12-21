@@ -144,6 +144,10 @@
             <a href="#terminal" class="btn-secondary">
               <i class="fas fa-terminal"></i> Try CLI Shell
             </a>
+            <!-- TODO: Link the resume PDF when it is available. -->
+            <button type="button" id="resume-btn" class="btn-secondary">
+              <i class="fas fa-file-pdf"></i> Resume
+            </button>
           </div>
 
           <!-- Social Links -->
@@ -165,21 +169,21 @@
           <div class="hero-badges">
             <div class="floating-badge badge-1">
               <i class="fab fa-react"></i>
-              <span>Next.js & React</span>
+              <span>React & TypeScript</span>
             </div>
             <div class="floating-badge badge-2">
-              <i class="fab fa-aws"></i>
-              <span>AWS & DevOps</span>
+              <i class="fab fa-python"></i>
+              <span>Python & Django</span>
             </div>
             <div class="floating-badge badge-3">
               <i class="fas fa-brain"></i>
-              <span>AI & LLM Orchestration</span>
+              <span>AI APIs & RAG</span>
             </div>
           </div>
 
           <div class="hero-avatar-wrapper">
             <div class="hero-avatar-inner">
-              <img src="images/Achal_portpholio.png" alt="Achal Mathew - Full-Stack Engineer" class="hero-avatar-img">
+              <img src="images/Achal_portpholio.png" alt="Achal Mathew - Software Developer" class="hero-avatar-img">
             </div>
           </div>
         </div>
@@ -281,160 +285,57 @@
         <div class="section-header">
           <span class="section-tag"><i class="fas fa-code"></i> Technical Stack</span>
           <h2 class="section-title">Skills & <span class="gradient-text">Proficiencies</span></h2>
-          <p class="section-subtitle">Battle-tested tools and frameworks used to engineer modern, resilient digital products.</p>
+          <p class="section-subtitle">Technologies and tools I use in projects and at work.</p>
         </div>
 
-        <!-- Skills Filter Tabs -->
         <div class="skills-nav">
-          <button class="skill-category-btn active" data-category="all">All Disciplines</button>
-          <button class="skill-category-btn" data-category="frontend">Frontend & UI</button>
-          <button class="skill-category-btn" data-category="backend">Backend & APIs</button>
-          <button class="skill-category-btn" data-category="cloud">Cloud & DevOps</button>
-          <button class="skill-category-btn" data-category="ai">AI & Data</button>
+          <button class="skill-category-btn active" data-category="all">All</button>
+          <button class="skill-category-btn" data-category="languages">Languages</button>
+          <button class="skill-category-btn" data-category="frontend">Frontend</button>
+          <button class="skill-category-btn" data-category="backend">Backend</button>
+          <button class="skill-category-btn" data-category="databases">Databases</button>
+          <button class="skill-category-btn" data-category="tools">Tools &amp; Deployment</button>
+          <button class="skill-category-btn" data-category="ai">AI APIs</button>
+          <button class="skill-category-btn" data-category="rag">RAG</button>
+          <button class="skill-category-btn" data-category="models">Model Tools</button>
+          <button class="skill-category-btn" data-category="coding">AI Coding Tools</button>
         </div>
-
-        <!-- Skills Grid -->
         <div class="skills-grid">
-          <!-- Skill 1 -->
+          <div class="glass-card skill-card" data-category="languages">
+            <div class="skill-header"><div class="skill-icon-wrap"><i class="fas fa-code"></i></div></div>
+            <div><h4 class="skill-name">Languages</h4><p class="skill-desc">Python, JavaScript, TypeScript (.ts, .tsx)</p></div>
+          </div>
           <div class="glass-card skill-card" data-category="frontend">
-            <div class="skill-header">
-              <div class="skill-icon-wrap"><i class="fab fa-react"></i></div>
-              <span class="skill-level-pill">Expert</span>
-            </div>
-            <div>
-              <h4 class="skill-name">React & Next.js 14</h4>
-              <p class="skill-desc">App Router, SSR, Server Actions, Suspense, State Management.</p>
-            </div>
-            <div class="skill-bar-track">
-              <div class="skill-bar-fill" data-level="96%"></div>
-            </div>
+            <div class="skill-header"><div class="skill-icon-wrap"><i class="fab fa-react"></i></div></div>
+            <div><h4 class="skill-name">Frontend</h4><p class="skill-desc">React, HTML, CSS, Bootstrap</p></div>
           </div>
-
-          <!-- Skill 2 -->
-          <div class="glass-card skill-card" data-category="frontend">
-            <div class="skill-header">
-              <div class="skill-icon-wrap"><i class="fab fa-js-square"></i></div>
-              <span class="skill-level-pill">Expert</span>
-            </div>
-            <div>
-              <h4 class="skill-name">TypeScript / JavaScript</h4>
-              <p class="skill-desc">Type safety, Generics, ESNext, AST transformations, Webpack/Vite.</p>
-            </div>
-            <div class="skill-bar-track">
-              <div class="skill-bar-fill" data-level="95%"></div>
-            </div>
-          </div>
-
-          <!-- Skill 3 -->
           <div class="glass-card skill-card" data-category="backend">
-            <div class="skill-header">
-              <div class="skill-icon-wrap"><i class="fab fa-node-js"></i></div>
-              <span class="skill-level-pill">Expert</span>
-            </div>
-            <div>
-              <h4 class="skill-name">Node.js & Express / Nest</h4>
-              <p class="skill-desc">Microservices, Async Event Loops, GraphQL & REST endpoints, WebSockets.</p>
-            </div>
-            <div class="skill-bar-track">
-              <div class="skill-bar-fill" data-level="92%"></div>
-            </div>
+            <div class="skill-header"><div class="skill-icon-wrap"><i class="fab fa-python"></i></div></div>
+            <div><h4 class="skill-name">Backend</h4><p class="skill-desc">Django, Flask, FastAPI</p></div>
           </div>
-
-          <!-- Skill 4 -->
-          <div class="glass-card skill-card" data-category="backend">
-            <div class="skill-header">
-              <div class="skill-icon-wrap"><i class="fab fa-python"></i></div>
-              <span class="skill-level-pill">Advanced</span>
-            </div>
-            <div>
-              <h4 class="skill-name">Python & FastAPI / Django</h4>
-              <p class="skill-desc">Asynchronous APIs, Data ETL, LangChain, PyTorch integration.</p>
-            </div>
-            <div class="skill-bar-track">
-              <div class="skill-bar-fill" data-level="90%"></div>
-            </div>
+          <div class="glass-card skill-card" data-category="databases">
+            <div class="skill-header"><div class="skill-icon-wrap"><i class="fas fa-database"></i></div></div>
+            <div><h4 class="skill-name">Databases</h4><p class="skill-desc">MySQL, PostgreSQL, Supabase</p></div>
           </div>
-
-          <!-- Skill 5 -->
-          <div class="glass-card skill-card" data-category="cloud">
-            <div class="skill-header">
-              <div class="skill-icon-wrap"><i class="fab fa-aws"></i></div>
-              <span class="skill-level-pill">Advanced</span>
-            </div>
-            <div>
-              <h4 class="skill-name">AWS Cloud & Serverless</h4>
-              <p class="skill-desc">Lambda, ECS/Fargate, S3, RDS, CloudFront, Route53, IAM, CloudWatch.</p>
-            </div>
-            <div class="skill-bar-track">
-              <div class="skill-bar-fill" data-level="88%"></div>
-            </div>
+          <div class="glass-card skill-card" data-category="tools">
+            <div class="skill-header"><div class="skill-icon-wrap"><i class="fab fa-docker"></i></div></div>
+            <div><h4 class="skill-name">Tools &amp; Deployment</h4><p class="skill-desc">Git, Docker, Firebase, Supabase</p></div>
           </div>
-
-          <!-- Skill 6 -->
-          <div class="glass-card skill-card" data-category="cloud">
-            <div class="skill-header">
-              <div class="skill-icon-wrap"><i class="fab fa-docker"></i></div>
-              <span class="skill-level-pill">Advanced</span>
-            </div>
-            <div>
-              <h4 class="skill-name">Docker & Kubernetes</h4>
-              <p class="skill-desc">Multi-stage builds, Container orchestration, Helm charts, CI/CD pipelines.</p>
-            </div>
-            <div class="skill-bar-track">
-              <div class="skill-bar-fill" data-level="87%"></div>
-            </div>
-          </div>
-
-          <!-- Skill 7 -->
-          <div class="glass-card skill-card" data-category="backend">
-            <div class="skill-header">
-              <div class="skill-icon-wrap"><i class="fas fa-database"></i></div>
-              <span class="skill-level-pill">Advanced</span>
-            </div>
-            <div>
-              <h4 class="skill-name">PostgreSQL, Redis & MongoDB</h4>
-              <p class="skill-desc">Indexing optimizations, Redis caching layers, schema design & migrations.</p>
-            </div>
-            <div class="skill-bar-track">
-              <div class="skill-bar-fill" data-level="93%"></div>
-            </div>
-          </div>
-
-          <!-- Skill 8 -->
           <div class="glass-card skill-card" data-category="ai">
-            <div class="skill-header">
-              <div class="skill-icon-wrap"><i class="fas fa-brain"></i></div>
-              <span class="skill-level-pill">Advanced</span>
-            </div>
-            <div>
-              <h4 class="skill-name">AI Orchestration & RAG</h4>
-              <p class="skill-desc">OpenAI / Anthropic APIs, Vector Embeddings (Pinecone/Chroma), Agents.</p>
-            </div>
-            <div class="skill-bar-track">
-              <div class="skill-bar-fill" data-level="85%"></div>
-            </div>
+            <div class="skill-header"><div class="skill-icon-wrap"><i class="fas fa-brain"></i></div></div>
+            <div><h4 class="skill-name">AI APIs</h4><p class="skill-desc">OpenAI API, Sarvam API</p></div>
           </div>
-        </div>
-
-        <!-- Marquee of Daily Tools -->
-        <div class="tools-marquee-wrap">
-          <div class="tools-track">
-            <div class="tool-chip"><i class="fab fa-git-alt"></i> Git & GitHub</div>
-            <div class="tool-chip"><i class="fas fa-terminal"></i> Zsh & Bash</div>
-            <div class="tool-chip"><i class="fab fa-figma"></i> Figma UI/UX</div>
-            <div class="tool-chip"><i class="fas fa-vial"></i> Jest & Vitest</div>
-            <div class="tool-chip"><i class="fab fa-stripe"></i> Stripe Billing</div>
-            <div class="tool-chip"><i class="fas fa-bolt"></i> Vite & Webpack</div>
-            <div class="tool-chip"><i class="fas fa-cloud"></i> Terraform (IaC)</div>
-            <div class="tool-chip"><i class="fas fa-server"></i> Nginx & Caddy</div>
-            <div class="tool-chip"><i class="fab fa-npm"></i> NPM & PNPM</div>
-            <!-- Duplicate for infinite seamless scroll -->
-            <div class="tool-chip"><i class="fab fa-git-alt"></i> Git & GitHub</div>
-            <div class="tool-chip"><i class="fas fa-terminal"></i> Zsh & Bash</div>
-            <div class="tool-chip"><i class="fab fa-figma"></i> Figma UI/UX</div>
-            <div class="tool-chip"><i class="fas fa-vial"></i> Jest & Vitest</div>
-            <div class="tool-chip"><i class="fab fa-stripe"></i> Stripe Billing</div>
-            <div class="tool-chip"><i class="fas fa-bolt"></i> Vite & Webpack</div>
+          <div class="glass-card skill-card" data-category="rag">
+            <div class="skill-header"><div class="skill-icon-wrap"><i class="fas fa-search"></i></div></div>
+            <div><h4 class="skill-name">RAG</h4><p class="skill-desc">Contributed to an in-house retrieval-augmented generation system at work.</p></div>
+          </div>
+          <div class="glass-card skill-card" data-category="models">
+            <div class="skill-header"><div class="skill-icon-wrap"><i class="fas fa-robot"></i></div></div>
+            <div><h4 class="skill-name">Model Tools</h4><p class="skill-desc">Ollama, Hugging Face</p></div>
+          </div>
+          <div class="glass-card skill-card" data-category="coding">
+            <div class="skill-header"><div class="skill-icon-wrap"><i class="fas fa-terminal"></i></div></div>
+            <div><h4 class="skill-name">AI Coding Tools</h4><p class="skill-desc">Antigravity, Cursor, Devin AI, Claude</p></div>
           </div>
         </div>
       </div>

@@ -39,11 +39,15 @@
 `,
 
     skills: () => `
-<div class="term-line"><span class="term-text-cyan">Languages:</span> TypeScript, JavaScript (ESNext), Python, Go, SQL, HTML5/CSS3</div>
-<div class="term-line"><span class="term-text-purple">Frontend:</span> React, Next.js, Vue, TailwindCSS, WebGL/Three.js, Redux Toolkit</div>
-<div class="term-line"><span class="term-text-green">Backend & APIs:</span> Node.js, Express, FastAPI, Django, GraphQL, REST, gRPC</div>
-<div class="term-line"><span class="term-text-yellow">Cloud & DevOps:</span> AWS (Lambda, ECS, S3, RDS), Docker, Kubernetes, CI/CD GitHub Actions, Terraform</div>
-<div class="term-line"><span class="term-text-red">Databases:</span> PostgreSQL, MongoDB, Redis, MySQL, Pinecone (Vector DB)</div>
+<div class="term-line">Languages: Python, JavaScript, TypeScript (.ts, .tsx)</div>
+<div class="term-line">Frontend: React, HTML, CSS, Bootstrap</div>
+<div class="term-line">Backend: Django, Flask, FastAPI</div>
+<div class="term-line">Databases: MySQL, PostgreSQL, Supabase</div>
+<div class="term-line">Tools: Git, Docker, Firebase, Supabase</div>
+<div class="term-line">AI APIs: OpenAI API, Sarvam API</div>
+<div class="term-line">RAG: Contributed to an in-house RAG system at work.</div>
+<div class="term-line">Model tools: Ollama, Hugging Face</div>
+<div class="term-line">AI coding tools: Antigravity, Cursor, Devin AI, Claude</div>
 `,
 
     projects: () => `

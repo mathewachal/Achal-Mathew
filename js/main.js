@@ -4,6 +4,9 @@
  */
 
 document.addEventListener('DOMContentLoaded', () => {
+  document.getElementById('resume-btn')?.addEventListener('click', () => {
+    showToast('Resume coming soon');
+  });
   // 1. Initial State & Theme / Accent Settings
   initThemeAndAccent();
 
@@ -308,25 +311,6 @@ function initStatsCounter() {
 function initSkillsFilter() {
   const categoryBtns = document.querySelectorAll('.skill-category-btn');
   const skillCards = document.querySelectorAll('.skill-card');
-  const skillBars = document.querySelectorAll('.skill-bar-fill');
-
-  // Trigger skill bar fill animation on view
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        skillBars.forEach(bar => {
-          const level = bar.getAttribute('data-level') || '90%';
-          bar.style.width = level;
-        });
-      }
-    });
-  }, { threshold: 0.2 });
-
-  const skillsGrid = document.querySelector('.skills-grid');
-  if (skillsGrid) {
-    observer.observe(skillsGrid);
-  }
-
   // Filter skills by category
   categoryBtns.forEach(btn => {
     btn.addEventListener('click', () => {
@@ -336,20 +320,7 @@ function initSkillsFilter() {
       btn.classList.add('active');
 
       skillCards.forEach(card => {
-        const cardCategory = card.getAttribute('data-category');
-        if (category === 'all' || cardCategory === category) {
-          card.style.display = 'flex';
-          setTimeout(() => {
-            card.style.opacity = '1';
-            card.style.transform = 'scale(1)';
-          }, 50);
-        } else {
-          card.style.opacity = '0';
-          card.style.transform = 'scale(0.95)';
-          setTimeout(() => {
-            card.style.display = 'none';
-          }, 300);
-        }
+        card.style.display = category === 'all' || card.dataset.category === category ? 'flex' : 'none';
       });
     });
   });
