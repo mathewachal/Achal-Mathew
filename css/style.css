@@ -1950,7 +1950,7 @@ section {
   }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 1024px) {
   :root {
     --header-height: 64px;
   }
@@ -2559,4 +2559,36 @@ section {
     width: 100%;
     text-align: left;
   }
+}
+
+/* Touch layouts and narrow screens */
+@media (max-width: 1024px) {
+  .header-inner { gap: 12px; }
+  .nav-links { padding-bottom: max(28px, env(safe-area-inset-bottom)); }
+  .nav-link, .mobile-toggle-btn, .theme-toggle-btn { min-height: 44px; }
+  .mobile-toggle-btn, .theme-toggle-btn { min-width: 44px; }
+  .about-grid, .contact-grid, .hero-grid { min-width: 0; }
+  .about-grid > *, .contact-grid > *, .hero-grid > * { min-width: 0; }
+  .timeline-period { max-width: 100%; white-space: normal; }
+}
+@media (max-width: 576px) {
+  .skills-grid, .projects-grid { grid-template-columns: minmax(0, 1fr); }
+  .skill-card, .project-card, .glass-card { min-width: 0; }
+  .skills-nav, .projects-filter-bar, .about-tabs { display: flex; flex-wrap: wrap; }
+  .skill-category-btn, .project-filter-btn, .about-tab-btn { min-height: 44px; }
+  .hero-cta-group .btn-secondary, .hero-cta-group .btn-primary { min-height: 46px; }
+  .timeline-header { flex-direction: column; }
+  .availability-badge, .timeline-company, .about-text, .contact-item-val { overflow-wrap: anywhere; }
+  .hero-visual { max-width: 100%; }
+  .floating-badge { margin-bottom: 0; }
+  .site-footer { padding-bottom: max(28px, env(safe-area-inset-bottom)); }
+}
+@media (pointer: coarse) {
+  .glass-card { backdrop-filter: none; -webkit-backdrop-filter: none; }
+  .glass-card:hover { transform: none; }
+  .accent-dot { width: 24px; height: 24px; }
+  .mobile-accent-picker .accent-dot { width: 22px; height: 22px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: 0.01ms !important; }
 }

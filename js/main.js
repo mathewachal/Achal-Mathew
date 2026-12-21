@@ -168,7 +168,7 @@ function initNavigation() {
     });
 
     window.addEventListener('resize', () => {
-      if (window.innerWidth > 768 && navLinks.classList.contains('open')) {
+      if (window.innerWidth > 1024 && navLinks.classList.contains('open')) {
         setMobileMenuState(false);
       }
     });
@@ -181,6 +181,10 @@ function initNavigation() {
 function initTypewriter() {
   const typewriterElem = document.getElementById('typewriter-text');
   if (!typewriterElem) return;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    typewriterElem.textContent = 'Software Developer';
+    return;
+  }
 
   const phrases = [
     'Software Developer',

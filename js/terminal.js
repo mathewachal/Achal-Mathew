@@ -188,19 +188,19 @@
       terminalInput.value = cmd;
       executeCommand(cmd);
       terminalInput.value = '';
-      terminalInput.focus();
+      if (window.matchMedia('(pointer: fine)').matches) terminalInput.focus();
     });
   });
 
   if (clearBtn) {
     clearBtn.addEventListener('click', () => {
       terminalHistory.innerHTML = '';
-      terminalInput.focus();
+      if (window.matchMedia('(pointer: fine)').matches) terminalInput.focus();
     });
   }
 
   // Focus input when clicking anywhere in terminal
-  terminalBody.addEventListener('click', () => {
-    terminalInput.focus();
+  terminalBody.addEventListener('click', (event) => {
+    if (event.target === terminalBody && window.matchMedia('(pointer: fine)').matches) terminalInput.focus();
   });
 })();

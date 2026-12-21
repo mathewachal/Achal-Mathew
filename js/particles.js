@@ -6,6 +6,11 @@
 (function () {
   const canvas = document.getElementById('particles-canvas');
   if (!canvas) return;
+  // Avoid continuous canvas work on touch devices and for reduced motion.
+  if (window.matchMedia('(pointer: coarse), (prefers-reduced-motion: reduce)').matches) {
+    canvas.hidden = true;
+    return;
+  }
 
   const ctx = canvas.getContext('2d');
   let particlesArray = [];
@@ -118,7 +123,7 @@
   function connectParticles(rgb) {
     const maxDistance = 120;
     for (let a = 0; a < particlesArray.length; a++) {
-      for (let b = a; b < particlesArray.length; b++) {
+      for (let b = a + 1; b < particlesArray.length; b++) {
         let dx = particlesArray[a].x - particlesArray[b].x;
         let dy = particlesArray[a].y - particlesArray[b].y;
         let distance = Math.sqrt(dx * dx + dy * dy);
@@ -146,9 +151,13 @@
     }
     connectParticles(rgb);
 
-    animationFrameId = requestAnimationFrame(animate);
+    if (!document.hidden) animationFrameId = requestAnimationFrame(animate);
   }
 
+  document.addEventListener('visibilitychange', () => {
+    cancelAnimationFrame(animationFrameId);
+    if (!document.hidden) animate();
+  });
   initParticles();
   animate();
 })();

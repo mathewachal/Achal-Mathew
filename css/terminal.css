@@ -257,3 +257,14 @@
     display: none;
   }
 }
+
+@media (max-width: 576px) {
+  .terminal-banner { font-size: 0; white-space: normal; }
+  .terminal-banner::after {
+    content: "Type help to list available commands.";
+    font-size: 0.85rem;
+  }
+  .terminal-input { font-size: 16px; }
+  .terminal-suggestions { gap: 8px; }
+  .cmd-pill, .term-action-btn { min-height: 36px; }
+}
