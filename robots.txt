@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://achal-mathew.web.app/sitemap.xml
