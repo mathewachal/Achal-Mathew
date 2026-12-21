@@ -71,3 +71,6 @@ node_modules/
 # AI agent skills
 .agents/
 skills-lock.json
+
+# Generated Firebase Hosting files
+hosting-build/
